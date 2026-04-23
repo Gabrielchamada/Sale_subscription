@@ -1,0 +1,102 @@
+@font-face { /* Local font */
+    font-family: 'Poppins';
+    src: url('/images/Fonts/Poppins-Regular.ttf');
+}
+
+body{
+    /* display */
+    display: flex;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+    /* background */
+    background-image: url("/images/bg-intro-desktop.png");
+    background-color: hsl(0, 100%, 74%);
+    /* text configurations */
+    font-size: 16px;
+    font-family: 'Poppins';
+}
+
+main{
+    /* display */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Left part */
+.Text_left{
+    /* display */
+    width: 50%;
+    height: 50%;
+    padding-left: 100px;
+}
+
+.Content{
+    /* display */
+    padding: 50px;
+}
+
+/* Right part */
+.Main_content{
+    /* display */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-right: 100px;
+}
+
+.Sale_message{
+    /* display */
+    padding: 2px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 0px hsl(0, 47%, 57%);
+    /* background */
+    background-color: hsl(248, 32%, 49%);
+    /* text configurations */
+    text-align: center;
+    color: aliceblue;
+}
+
+.Informations{
+    /* display */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 0px hsl(0, 47%, 57%) ;
+    /* background */
+    background-color: rgb(255, 255, 255);
+}
+
+.Input_data{
+    /* display */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#Button_claim{
+    /* display */
+    padding: 20px;
+    border-color: hsl(154, 59%, 51%);
+    border-radius: 5px;
+    /* background */
+    background-color: hsl(154, 59%, 51%);
+}
+
+.Terms{
+    /* display */
+    width: auto;
+    /* text configurations */
+    text-align: center;
+}
+
+
+
+/* Footer */
+footer{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
