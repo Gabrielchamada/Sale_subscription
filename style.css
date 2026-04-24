@@ -2,11 +2,14 @@
     font-family: 'Poppins';
     src: url('/images/Fonts/Poppins-Regular.ttf');
 }
+*{
+    box-sizing: border-box; /* !this commnet is for me! pls learn about this*/
+}
 
 body{
     /* display */
     display: flex;
-    height: 90vh;
+    min-height: 100vh;
     justify-content: center;
     align-items: center;
     /* background */
@@ -20,7 +23,6 @@ body{
 main{
     /* display */
     display: flex;
-    justify-content: space-between;
     align-items: center;
 }
 
@@ -28,8 +30,18 @@ main{
 .Text_left{
     /* display */
     width: 50%;
-    height: 50%;
     padding-left: 100px;
+    /* text configurations */
+    font-weight: bolder;
+    color: rgb(255, 255, 255);
+}
+.Title{
+    font-weight: 700;
+}
+
+.Text_left p{
+    /* text configurations */
+    font-weight: normal;
 }
 
 .Content{
@@ -60,43 +72,76 @@ main{
 
 .Informations{
     /* display */
+    padding: 30px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    padding: 30px;
     border-radius: 10px;
     box-shadow: 0px 5px 0px hsl(0, 47%, 57%) ;
+    width: 400px;
     /* background */
     background-color: rgb(255, 255, 255);
+    /* text configurations */
+    text-align: left;
+}
+
+.Area_actions{
+    /* display */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    align-items: stretch;
 }
 
 .Input_data{
     /* display */
-    padding: 10px;
+    padding: 15px;
     border-radius: 5px;
+    border: 1px solid hsl(249, 10%, 26%);
+    width: 100%;
+    /* text configurations */
+    font-weight: 600;
 }
 
 #Button_claim{
     /* display */
     padding: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     border-color: hsl(154, 59%, 51%);
     border-radius: 5px;
+    width: 100%;
     /* background */
     background-color: hsl(154, 59%, 51%);
+    /* text configurations */
+    font-size: 16px;
+    color: white;
+    font-weight: bolder;
+    /* Style */
+    box-shadow: 0 5px 0px hsl(154, 57%, 46%);
+    border: none;
+    cursor: pointer;
 }
 
 .Terms{
     /* display */
-    width: auto;
+    max-width: 300px;
     /* text configurations */
+    font-size: small;
     text-align: center;
+    margin: 0 auto;
 }
-
-
 
 /* Footer */
 footer{
     position: fixed;
     bottom: 0;
     right: 0;
+}
+
+/* animations and style actions */
+
+.Input_data:focus{
+    outline: none;
+    border: 1px solid hsl(246, 25%, 77%);
 }
